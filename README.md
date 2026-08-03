@@ -1,1 +1,1 @@
-##This is my first reprastory in my GitHup!
+##This is my first repository in my GitHup!
